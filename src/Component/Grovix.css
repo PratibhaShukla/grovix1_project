@@ -1,0 +1,45 @@
+.grovix-main-container{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(243, 243, 249);
+    display: flex;
+    padding: 45px 30px;
+    display: flex;
+    justify-content: center;
+    
+   
+}
+
+.grovix-container{
+    max-width: 700px;
+    text-align: center;
+    
+
+}
+
+
+.grovix-container h2{
+    font-size: 32px;
+    color: #373838;
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+
+   
+   
+   
+    
+}
+
+.grovix-container p{
+    font-size: 13px;
+    color: #333;
+    line-height: 1.5;
+    font-weight: 300;
+    margin-bottom: 15px;
+    text-align: justify;
+   
+}
+
+
+
+

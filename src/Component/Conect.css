@@ -1,0 +1,123 @@
+.container-update{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px 60px;
+   
+
+}
+
+.middle-container{
+    padding: 35px 40px;
+    max-width: 50%;
+    min-width: 300px;
+    flex-wrap: wrap;
+
+    
+   
+    
+}
+
+
+
+.middle-container h1 {
+    font-size: 40px;
+    color: #000;
+    font-weight: bold;
+    margin: 0px;
+    margin-top: 0px;
+
+   
+
+  
+   
+
+}
+
+.word-color {
+    color: #9431eb;
+    font-size: 40px;
+    font-weight: bold;
+   
+    
+   
+   
+    
+    
+    
+ 
+
+
+    
+  
+    
+
+
+
+    
+    
+    
+    
+}
+
+.middle-para{
+    color: #312222;
+    font-size: medium;
+    line-height: 1.2;
+}
+
+.hire-button{
+   background-color: #9431eb;
+   color: white;
+   border-radius: 6px;
+   padding: 6px 10px;
+   font-size: small;
+   border: 1px solid white;
+   margin-right: 15px;
+   cursor: pointer;
+
+}
+
+.explore-button{
+   background-color: #ffffff;
+   color: rgb(35, 34, 34);
+   border-radius: 6px;
+   padding: 6px 10px;
+   font-size: small;
+   cursor: pointer;
+   border: none;
+    border: 1.5px solid rgb(221, 216, 216);
+
+
+}
+
+.info-down{
+    color: rgb(46, 45, 45);
+    font-size: small;
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+    
+    
+
+}
+
+.conect-right img{
+    max-width: 400px;
+    border-radius: 15px;
+    height: auto;
+    
+  
+   
+   
+    
+  
+  
+  
+
+
+
+}
+
+
+

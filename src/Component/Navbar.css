@@ -1,0 +1,80 @@
+.navbar-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 15px 25px;
+    box-shadow: 0 1.5px rgba(0,0,0,0.1);
+    text-align: justify;
+}
+
+.grovix-logo{
+    font-size: 20px;
+    color: #272a36;
+    font-weight: bold;
+}
+
+.main-container{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+     
+   
+
+}
+
+.main-container li{
+    font-size: 15px;
+      list-style: none;
+      color:#4c4d4f ;
+      cursor: pointer;
+     
+      
+
+
+}
+
+.nav-button{
+    display: flex;
+    gap: 15px;
+
+
+
+}
+
+.companies-button{
+    border-radius: 5px;
+    background-color:#ffffff;
+    font-weight: lighter;
+    font-size: small;
+    border: none;
+    cursor: pointer;
+    padding: 4px 10px;
+    border: 1.5px solid rgb(221, 216, 216);
+    
+    
+    
+    
+}
+
+.jobs-button{
+    color: white;
+    border-radius: 5px;
+    font-weight:lighter;
+    background-color: #9431eb;
+    border: none;
+    padding: 4px 10px;
+    cursor: pointer;
+    font-size: small;
+    
+
+
+}
+
+
+
+
+
+

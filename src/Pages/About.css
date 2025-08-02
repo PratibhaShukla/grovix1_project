@@ -1,0 +1,71 @@
+.about-page {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  background-color: white;
+  padding: 40px 25px;
+  margin: auto;
+  
+}
+
+.back-home {
+  font-size: 12px;
+  color: #6b6a6a;
+  text-decoration: none;
+  font-weight: 400;
+  text-align: left;
+  display: flex;
+  background-color: rgb(252, 242, 242);
+  padding: 10px;
+  margin: auto;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-container {
+  max-width: 700px;
+  margin: auto;
+  font-size: 25px;
+}
+
+.highlight {
+  color: #9431eb;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-para-container {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: rgb(43, 42, 42);
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 10px;
+}
+
+.main-page {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.info-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.page-number {
+  font-size: 20px;
+  font-weight: bold;
+  color: #9431eb;
+  margin-bottom: 2px;
+  line-height: 1;
+}
+
+.page-text {
+  font-size: 14px;
+  color: rgb(43, 42, 42);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1;
+}
